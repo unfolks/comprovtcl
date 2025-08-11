@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Company Profile - Gudang Penyimpanan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <div class="logo"><img src="logo_white2.png" alt="logo"></div>
+      <nav>
+        <a href="#home">Beranda</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#services">Layanan</a>
+        <a href="#gallery">Galeri</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Solusi Gudang Penyimpanan Terbaik</h1>
+      <p>Menyediakan layanan penyimpanan aman, bersih, dan terpercaya untuk kebutuhan bisnis Anda.</p>
+      <button onclick="scrollToSection('contact')">Hubungi Kami</button>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about container">
+    <h2>Tentang Kami</h2>
+    <p>
+      WarehouseCo adalah perusahaan penyedia gudang penyimpanan yang berdiri sejak 2010.
+      Kami berkomitmen memberikan layanan terbaik dengan sistem keamanan 24 jam, manajemen inventaris yang canggih, dan lokasi strategis.
+    </p>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="services container">
+    <h2>Layanan Kami</h2>
+    <div class="service-cards">
+      <div class="card">
+        <h3>Gudang Umum</h3>
+        <p>Penyimpanan barang untuk berbagai kebutuhan bisnis dengan biaya terjangkau.</p>
+      </div>
+      <div class="card">
+        <h3>Cold Storage</h3>
+        <p>Fasilitas penyimpanan bersuhu rendah untuk produk makanan & farmasi.</p>
+      </div>
+      <div class="card">
+        <h3>Manajemen Inventaris</h3>
+        <p>Sistem pelacakan barang real-time untuk memudahkan kontrol stok.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="gallery container">
+    <h2>Galeri</h2>
+    <div class="gallery-grid">
+      <img src="https://source.unsplash.com/400x300/?warehouse,1" alt="Warehouse 1" />
+      <img src="https://source.unsplash.com/400x300/?warehouse,2" alt="Warehouse 2" />
+      <img src="https://source.unsplash.com/400x300/?warehouse,3" alt="Warehouse 3" />
+      <img src="https://source.unsplash.com/400x300/?warehouse,4" alt="Warehouse 4" />
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact container">
+    <h2>Hubungi Kami</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Nama Anda" required />
+      <input type="email" id="email" placeholder="Email" required />
+      <textarea id="message" placeholder="Pesan Anda" required></textarea>
+      <button type="submit">Kirim</button>
+    </form>
+    <p id="formResponse"></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 WarehouseCo. Semua Hak Dilindungi.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

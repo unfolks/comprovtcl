@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WarehouseCo - Company Profile</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body class="font-sans">
+
+<!-- HEADER -->
+<header class="bg-gray-300 text-white fixed w-full z-50">
+  <div class="container mx-auto flex justify-between items-center p-4">
+    <div class="text-2xl font-bold"><img src="assets/logo_white2.png" alt="logo"></div>
+
+    <!-- Desktop Nav -->
+    <nav class="space-x-4 hidden md:flex">
+      <a href="#home" class="hover:text-blue-400 text-black">Home</a>
+      <a href="#about" class="hover:text-blue-400 text-black">About Us</a>
+      <a href="#services" class="hover:text-blue-400 text-black">Facility and Service</a>
+      <a href="#gallery" class="hover:text-blue-400 text-black">Galeri</a>
+      <a href="#gallery" class="hover:text-blue-400 text-black">Galeri</a>
+      <a href="#contact" class="hover:text-blue-400 text-black">Kontak</a>
+    </nav>
+
+    <!-- Mobile Hamburger -->
+    <button id="menuBtn" class="md:hidden focus:outline-none">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </div>
+</header>
+
+<!-- SIDEBAR MOBILE -->
+<div id="mobileMenu" class="fixed top-0 right-0 w-64 h-full bg-gray-800 text-white transform translate-x-full transition-transform duration-300 md:hidden z-50">
+  <div class="p-4 flex justify-between items-center border-b border-gray-700">
+    <span class="text-xl font-bold">Menu</span>
+    <button id="closeMenu" class="focus:outline-none">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+  </div>
+  <nav class="flex flex-col space-y-4 p-4">
+    <a href="#home" class="hover:text-yellow-400" onclick="closeSidebar()">Home</a>
+    <a href="#about" class="hover:text-yellow-400" onclick="closeSidebar()">About Us</a>
+    <a href="#services" class="hover:text-yellow-400" onclick="closeSidebar()">Facility and Service</a>
+    <a href="#gallery" class="hover:text-yellow-400" onclick="closeSidebar()">Galeri</a>
+    <a href="#contact" class="hover:text-yellow-400" onclick="closeSidebar()">Kontak</a>
+  </nav>
+</div>
+
+  <!-- HERO -->
+  <section id="home" class="relative bg-cover bg-center h-[80vh]" style="background-image: url('assets/storage2.jpg');">
+    <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col justify-center items-center text-center text-white p-4" data-aos="zoom-in" data-aos-duration="1000">
+      <h1 class="text-4xl md:text-5xl font-bold">Specialist on Cold Storage Service Provider</h1>
+      <p class="mt-4 text-lg max-w-2xl">Menyediakan Facility and Service penyimpanan aman, bersih, dan terpercaya untuk kebutuhan bisnis Anda.</p>
+      <button onclick="scrollToSection('contact')" class="mt-6 bg-yellow-500 hover:bg-yellow-600 text-black font-semibold py-2 px-6 rounded-lg">Hubungi Kami</button>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-16 container mx-auto px-4" data-aos="fade-up" data-aos-duration="800">
+    <h2 class="text-3xl font-bold text-center mb-6">About Us</h2>
+    <p class="text-center max-w-3xl mx-auto text-gray-700">
+      WarehouseCo adalah perusahaan penyedia gudang penyimpanan yang berdiri sejak 2010.
+      Kami berkomitmen memberikan Facility and Service terbaik dengan sistem keamanan 24 jam, manajemen inventaris yang canggih, dan lokasi strategis.
+    </p>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="bg-gray-100 py-16">
+    <div class="container mx-auto px-4" data-aos="fade-up" data-aos-duration="800">
+      <h2 class="text-3xl font-bold text-center mb-10">Facility and Service</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition" data-aos="flip-left" data-aos-delay="100">
+          <h3 class="text-xl font-semibold mb-2">Gudang Umum</h3>
+          <p>Penyimpanan barang untuk berbagai kebutuhan bisnis dengan biaya terjangkau.</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition" data-aos="flip-left" data-aos-delay="200">
+          <h3 class="text-xl font-semibold mb-2">Cold Storage</h3>
+          <p>Fasilitas penyimpanan bersuhu rendah untuk produk makanan & farmasi.</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition" data-aos="flip-left" data-aos-delay="300">
+          <h3 class="text-xl font-semibold mb-2">Manajemen Inventaris</h3>
+          <p>Sistem pelacakan barang real-time untuk memudahkan kontrol stok.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="py-16 container mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-10" data-aos="fade-up">Galeri</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <img src="assets/Tampak-depan.jpg" class="rounded-lg shadow aspect-square" alt="Warehouse 1" data-aos="zoom-in" data-aos-delay="100">
+      <img src="assets/2.jpg" class="rounded-lg shadow aspect-square" alt="Warehouse 2" data-aos="zoom-in" data-aos-delay="200">
+      <img src="assets/cs-picker.jpg" class="rounded-lg shadow aspect-square" alt="Warehouse 3" data-aos="zoom-in" data-aos-delay="300">
+      <img src="assets/Lantai-CS06-scaled.jpg" class="rounded-lg shadow aspect-square" alt="Warehouse 4" data-aos="zoom-in" data-aos-delay="400">
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="bg-gray-100 py-16">
+    <div class="container mx-auto px-4 max-w-lg" data-aos="fade-up" data-aos-duration="800">
+      <h2 class="text-3xl font-bold text-center mb-6">Hubungi Kami</h2>
+      <form id="contactForm" class="bg-white p-6 rounded-lg shadow space-y-4">
+        <input type="text" id="name" placeholder="Nama Anda" required class="w-full border border-gray-300 rounded p-2">
+        <input type="email" id="email" placeholder="Email" required class="w-full border border-gray-300 rounded p-2">
+        <textarea id="message" placeholder="Pesan Anda" required class="w-full border border-gray-300 rounded p-2"></textarea>
+        <button type="submit" class="w-full bg-yellow-500 hover:bg-yellow-600 text-black font-semibold py-2 px-6 rounded">Kirim</button>
+      </form>
+      <p id="formResponse" class="mt-4 text-center text-green-600"></p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-white text-center py-4" >
+    <p>© 2025 WarehouseCo. Semua Hak Dilindungi.</p>
+  </footer>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+    }
+    document.getElementById("contactForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value;
+      document.getElementById("formResponse").innerText =
+        `Terima kasih, ${name}! Pesan Anda telah terkirim.`;
+      this.reset();
+    });
+  </script>
+  <script>
+  const menuBtn = document.getElementById('menuBtn');
+  const closeMenu = document.getElementById('closeMenu');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.remove('translate-x-full');
+  });
+
+  closeMenu.addEventListener('click', () => {
+    mobileMenu.classList.add('translate-x-full');
+  });
+
+  function closeSidebar() {
+    mobileMenu.classList.add('translate-x-full');
+  }
+</script>
+
+</body>
+</html>

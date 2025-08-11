@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+.container {
+  width: 85%;
+  margin: auto;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+header {
+  background: transparent;
+  color: #fff;
+  padding: 10px 0;
+}
+header .logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+header nav {
+  float: right;
+}
+header nav a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+}
+header nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  background: url('https://source.unsplash.com/1600x600/?warehouse') center/cover no-repeat;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+.hero-text {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 20px;
+}
+.hero button {
+  background: #ff9800;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+.hero button:hover {
+  background: #e68900;
+}
+
+section {
+  padding: 40px 0;
+}
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.services .service-cards {
+  display: flex;
+  gap: 20px;
+}
+.card {
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 8px;
+  flex: 1;
+  text-align: center;
+}
+.card:hover {
+  background: #ddd;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+.gallery-grid img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.contact input, .contact textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.contact button {
+  background: #1f3b4d;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+.contact button:hover {
+  background: #162936;
+}
+
+footer {
+  background: #1f3b4d;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}

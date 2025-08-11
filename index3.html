@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TCL Group - Company Profile</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body class="font-sans bg-gray-50 scroll-smooth">
+
+<!-- HEADER -->
+<header class="bg-white shadow fixed w-full z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+    <div class="text-2xl font-bold text-blue-600"><img src="assets/logo_white2.png" alt="logo"></div>
+    <nav class="hidden md:flex space-x-6">
+      <a href="#home" class="hover:text-blue-500">Home</a>
+      <a href="#about" class="hover:text-blue-500">About Us</a>
+      <a href="#facility" class="hover:text-blue-500">Facility & Service</a>
+      <a href="#career" class="hover:text-blue-500">Career</a>
+      <a href="#contact" class="hover:text-blue-500">Contact Us</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </div>
+</header>
+
+<!-- SIDEBAR MOBILE -->
+<div id="mobileMenu" class="fixed top-0 right-0 w-64 h-full bg-blue-900 text-white transform translate-x-full opacity-0 transition-all duration-300 ease-in-out z-50">
+  <div class="flex justify-between items-center p-4 border-b border-blue-700">
+    <span class="text-lg font-semibold">Menu</span>
+    <button id="closeMenu">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+  </div>
+  <nav class="flex flex-col space-y-4 p-4">
+    <a href="#home" class="hover:text-yellow-400" onclick="closeSidebar()">Home</a>
+    <a href="#about" class="hover:text-yellow-400" onclick="closeSidebar()">About Us</a>
+    <a href="#facility" class="hover:text-yellow-400" onclick="closeSidebar()">Facility & Service</a>
+    <a href="#career" class="hover:text-yellow-400" onclick="closeSidebar()">Career</a>
+    <a href="#contact" class="hover:text-yellow-400" onclick="closeSidebar()">Contact Us</a>
+  </nav>
+</div>
+
+<!-- HERO -->
+<section id="home" class="h-screen bg-cover bg-center relative" style="background-image: url('https://source.unsplash.com/1600x900/?warehouse,storage');">
+  <div class="absolute inset-0 bg-gradient-to-r from-blue-900/80 to-black/60 flex flex-col justify-center items-center text-center text-white p-4" data-aos="fade-up">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">Your Trusted Storage Partner</h1>
+    <p class="max-w-2xl mb-6">Providing secure, modern, and efficient warehouse solutions tailored to your business needs.</p>
+    <a href="#contact" class="bg-yellow-500 hover:bg-yellow-600 text-black px-6 py-3 rounded-lg font-semibold">Get in Touch</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-16 max-w-6xl mx-auto px-4" data-aos="fade-right">
+  <h2 class="text-3xl font-bold text-center mb-6">About Us</h2>
+  <p class="text-gray-700 text-center max-w-3xl mx-auto">
+    StoragePro has been a leader in warehouse and cold storage solutions since 2010. 
+    We are committed to delivering top-quality facilities and services, 
+    equipped with 24/7 security systems, advanced inventory management, and strategic locations.
+  </p>
+</section>
+
+<!-- FACILITY & SERVICE -->
+<section id="facility" class="bg-gray-100 py-16">
+  <div class="max-w-6xl mx-auto px-4" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-center mb-10">Facility & Service</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition" data-aos="zoom-in" data-aos-delay="100">
+        <h3 class="text-xl font-semibold mb-2">General Warehousing</h3>
+        <p>Flexible storage options for various business needs at affordable rates.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition" data-aos="zoom-in" data-aos-delay="200">
+        <h3 class="text-xl font-semibold mb-2">Cold Storage</h3>
+        <p>Low-temperature facilities for food, pharmaceuticals, and sensitive goods.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition" data-aos="zoom-in" data-aos-delay="300">
+        <h3 class="text-xl font-semibold mb-2">Inventory Management</h3>
+        <p>Real-time tracking systems for efficient stock control and logistics.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAREER -->
+<section id="career" class="py-16 max-w-6xl mx-auto px-4" data-aos="fade-left">
+  <h2 class="text-3xl font-bold text-center mb-6">Career</h2>
+  <p class="text-center max-w-3xl mx-auto text-gray-700">
+    Join our growing team and be part of a company that values innovation, efficiency, and customer satisfaction.
+    We offer a dynamic work environment and opportunities for career growth.
+  </p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="bg-gray-100 py-16">
+  <div class="max-w-lg mx-auto px-4" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-center mb-6">Contact Us</h2>
+    <form id="contactForm" class="bg-white p-6 rounded-lg shadow space-y-4">
+      <input type="text" id="name" placeholder="Your Name" required class="w-full border border-gray-300 rounded p-2">
+      <input type="email" id="email" placeholder="Email Address" required class="w-full border border-gray-300 rounded p-2">
+      <textarea id="message" placeholder="Your Message" required class="w-full border border-gray-300 rounded p-2"></textarea>
+      <button type="submit" class="w-full bg-yellow-500 hover:bg-yellow-600 text-black font-semibold py-2 px-6 rounded">Send</button>
+    </form>
+    <p id="formResponse" class="mt-4 text-center text-green-600"></p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-blue-900 text-white text-center py-4">
+  <p>© 2025 StoragePro. All Rights Reserved.</p>
+</footer>
+
+<!-- SCRIPTS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init();
+  
+  const menuBtn = document.getElementById('menuBtn');
+  const closeMenu = document.getElementById('closeMenu');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.remove('translate-x-full', 'opacity-0');
+  });
+
+  closeMenu.addEventListener('click', () => {
+    mobileMenu.classList.add('translate-x-full', 'opacity-0');
+  });
+
+  function closeSidebar() {
+    mobileMenu.classList.add('translate-x-full', 'opacity-0');
+  }
+
+  document.getElementById("contactForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    const name = document.getElementById("name").value;
+    document.getElementById("formResponse").innerText = `Thank you, ${name}! Your message has been sent.`;
+    this.reset();
+  });
+</script>
+
+</body>
+</html>
