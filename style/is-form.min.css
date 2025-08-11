@@ -611,7 +611,7 @@ select {
     }
 }
 
-.p-form .c-header__logo .basic {
+.p-form .c-header__logo {
     display: none
 }
 
